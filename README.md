@@ -1,4 +1,5 @@
-<img align="left" width="300" src="https://file.garden/agiJ73V3JAahZNUJ/sb">
+<img align="left" width="350" src="https://file.garden/agiJ73V3JAahZNUJ/sb">
+</br>
 </br>
 <p align="center"><a href="https://campy.atabook.org/"><img width="400" src="https://file.garden/agiJ73V3JAahZNUJ/chatbox1"></a></p>
 
